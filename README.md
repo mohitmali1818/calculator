@@ -13,3 +13,10 @@ A simple calculator built using:
 - Multiplication
 - Division
 - Clear button
+
+## 📸 Preview
+
+![Calculator Screenshot](cal1.png)
+## 📸 Preview
+
+![Calculator Screenshot](cal2.png)
